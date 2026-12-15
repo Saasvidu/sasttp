@@ -1,0 +1,1 @@
+A simple http server built using Go. Enforces request idempotency.

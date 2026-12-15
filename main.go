@@ -49,6 +49,8 @@ func main() {
 		log.Fatal("Error opening connection:", err)
 	}
 
+	fmt.Println("Listening on port 42069...")
+
 	for {
 		conn, err := listener.Accept()
 		if err != nil {

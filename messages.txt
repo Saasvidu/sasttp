@@ -1,0 +1,4 @@
+ Wassup bbgs?
+ This is a learning experiment for me to build an http server from tcp.
+ And also try to enforce idempotent requests.
+
